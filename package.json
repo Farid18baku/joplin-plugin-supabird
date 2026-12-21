@@ -1,0 +1,44 @@
+{
+  "name": "joplin-plugin-supabird",
+  "version": "1.0.0",
+  "scripts": {
+    "dist": "webpack --env joplin-plugin-config=buildMain && node build-webview.mjs && webpack --env joplin-plugin-config=buildExtraScripts && webpack --env joplin-plugin-config=createArchive",
+    "prepare": "npm run dist",
+    "updateVersion": "webpack --env joplin-plugin-config=updateVersion",
+    "update": "npm install -g generator-joplin && yo joplin --node-package-manager npm --update --force",
+    "test": "node --experimental-strip-types --test test/*.test.mjs"
+  },
+  "license": "MIT",
+  "keywords": [
+    "joplin-plugin",
+    "supabird",
+    "social-media",
+    "scheduler"
+  ],
+  "files": [
+    "publish"
+  ],
+  "devDependencies": {
+    "@types/node": "^18.7.13",
+    "chalk": "^4.1.0",
+    "copy-webpack-plugin": "^11.0.0",
+    "fs-extra": "^10.1.0",
+    "glob": "^8.0.3",
+    "tar": "^6.1.11",
+    "ts-loader": "^9.3.1",
+    "typescript": "^4.8.2",
+    "webpack": "^5.74.0",
+    "webpack-cli": "^4.10.0",
+    "esbuild": "^0.25.0"
+  },
+  "description": "Send the current note or selected text to SupaBird as a draft, to your next free slot or for a chosen time.",
+  "author": "SupaBird",
+  "homepage": "https://supabird.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Farid18baku/joplin-plugin-supabird.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Farid18baku/joplin-plugin-supabird/issues"
+  }
+}

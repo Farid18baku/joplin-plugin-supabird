@@ -1,0 +1,7 @@
+dist/
+node_modules/
+publish/
+BUILD-LOG.md
+test-screens/
+*.tgz
+.DS_Store

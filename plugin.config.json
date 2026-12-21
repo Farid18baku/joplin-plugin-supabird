@@ -1,0 +1,6 @@
+{
+	"extraScripts": [],
+	"webpackOverrides": {
+		"optimization": { "minimize": false }
+	}
+}
