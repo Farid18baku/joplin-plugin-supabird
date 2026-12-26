@@ -14,7 +14,7 @@ In Joplin desktop: **Settings → Plugins**, search for **SupaBird**, install an
 
 ## Connect
 
-1. In SupaBird ([x.supabird.io](https://x.supabird.io)) open **Profile → API & Apps** and make a key. The API needs a Pro or trial account.
+1. In SupaBird ([x.supabird.io](https://x.supabird.io)) open **Profile → API & Apps** and make a key. SupaBird is a paid app with a free trial; there is no free plan.
 2. In Joplin open the plugin (see below) and paste the key, or put it in **Settings → SupaBird**.
 
 **Tools → SupaBird: Check connection** shows which account the key belongs to.

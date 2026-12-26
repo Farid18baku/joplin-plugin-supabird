@@ -2,7 +2,7 @@
 	"manifest_version": 1,
 	"id": "io.supabird.joplin",
 	"app_min_version": "3.7",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"name": "SupaBird",
 	"description": "Send the current note or selected text to SupaBird as a draft, to your next free slot or for a chosen time.",
 	"author": "SupaBird",
@@ -30,5 +30,11 @@
 	},
 	"platforms": [
 		"desktop"
-	]
+	],
+	"screenshots": [
+		{ "src": "screenshots/screenshot-1-compose-1280x800.png", "label": "A note opened as a SupaBird post" },
+		{ "src": "screenshots/screenshot-2-draft-1280x800.png", "label": "The post saved as a draft" },
+		{ "src": "screenshots/screenshot-3-schedule-1280x800.png", "label": "Scheduling the post for a day and time" }
+	],
+	"promo_tile": { "src": "screenshots/promo-tile-440x280.png", "label": "SupaBird: turn notes into posts" }
 }
